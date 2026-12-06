@@ -13,7 +13,7 @@ iOS · Android · Full-Stack · San Diego, CA
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-[pixelper.com](https://pixelper.com)
+[deadpixel.llc](https://deadpixel.llc)
 
 10+ years building production mobile and web applications. I've shipped apps used by hundreds of thousands of people at companies like Starbucks, American Airlines, and Wrapify — and I build and maintain my own products on the side.
 
