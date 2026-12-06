@@ -23,6 +23,11 @@ iOS · Android · Full-Stack · San Diego, CA
 
 <table>
 <tr>
+<td align="center" width="80"><a href="https://rhythmbreach.com"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/87/60/40876052-1d1c-bf24-57f3-5446fbfe5001/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg" width="64" height="64"></a></td>
+<td valign="middle"><b>Rhythm Breach: Music RPG</b><br>A daily rhythm game: a new song every day, plus a story of boss fights played to the music, live Versus rooms and a beat maker. SwiftUI + SpriteKit · Swift (Vapor) server<br><br><a href="https://apps.apple.com/us/app/rhythm-breach-music-rpg/id6821470174"><img src="https://raw.githubusercontent.com/christopherkmoore/christopherkmoore/main/app-store.svg" height="40"></a></td>
+</tr>
+<tr><td colspan="2"><br></td></tr>
+<tr>
 <td align="center" width="80"><a href="https://border-times.com"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/49/3a/32493a4c-6af7-0e71-aea6-21edbf62cf9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" width="64" height="64"></a></td>
 <td valign="middle"><b>Border Times</b><br>Live border crossing wait times, crowdsourced from an active community. SwiftUI + Kotlin Compose · AWS Lambda + DynamoDB<br><br><a href="https://apps.apple.com/us/app/border-times/id6753611647"><img src="https://raw.githubusercontent.com/christopherkmoore/christopherkmoore/main/app-store.svg" height="40"></a>&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.bordertimes.app"><img src="https://raw.githubusercontent.com/christopherkmoore/christopherkmoore/main/google-play.png" height="40"></a></td>
 </tr>
